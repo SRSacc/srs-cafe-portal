@@ -10,4 +10,4 @@ export default defineConfig({
       'srs-cafe-portal.onrender.com',  // Add the Render domain
     ],
   },
-})
+});
